@@ -1,0 +1,102 @@
+/* AssetFlow — styles (theme-safe: inherit + rgba, no hardcoded light/dark). */
+
+/* ---- Runner ---- */
+.af-run-card { max-width: 820px; margin: 16px auto; }
+.af-card-icon { font-size: 2.4rem; line-height: 1; }
+
+.af-section {
+    border: 1px solid var(--tblr-border-color, rgba(127,127,127,.25));
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 14px 0;
+    background: rgba(127,127,127,.04);
+}
+.af-section-title {
+    display: flex; align-items: center; gap: 8px;
+    font-weight: 700; font-size: 1rem; margin: 0 0 12px 0;
+}
+.af-section-title .af-step {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 24px; height: 24px; border-radius: 50%;
+    background: #4f46e5; color: #fff; font-size: .8rem; font-weight: 700;
+}
+
+.af-step-header {
+    display: flex; align-items: center; gap: 8px;
+    font-weight: 700; font-size: 1.05rem;
+    margin: 20px 0 12px; padding-bottom: 6px;
+    border-bottom: 1px solid rgba(127,127,127,.2);
+}
+
+.af-field-row { margin-bottom: 14px; }
+.af-field-row > label { font-weight: 600; display: block; margin-bottom: 4px; }
+.af-help { font-size: .82rem; opacity: .65; margin-top: 4px; }
+.af-subpick { margin-bottom: 8px; }
+.af-subpick-label { font-size: .85rem; opacity: .7; display: inline-block; min-width: 96px; }
+
+.af-actions-box {
+    border: 1px dashed rgba(127,127,127,.4);
+    border-radius: 10px; padding: 10px 14px; margin-top: 6px;
+    background: rgba(99,102,241,.06);
+}
+
+/* ---- Form cards (landing / picker) ---- */
+.af-form-grid {
+    display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+.af-form-card {
+    display: flex; gap: 12px; align-items: flex-start;
+    border: 1px solid var(--tblr-border-color, rgba(127,127,127,.25));
+    border-radius: 12px; padding: 14px 16px; text-decoration: none;
+    color: inherit; background: var(--tblr-bg-surface, rgba(127,127,127,.04));
+    transition: border-color .15s, transform .1s;
+}
+.af-form-card:hover { border-color: #4f46e5; transform: translateY(-1px); }
+.af-form-card .af-form-ico {
+    font-size: 1.8rem; line-height: 1; flex: 0 0 auto;
+}
+.af-form-card .af-form-name { font-weight: 700; }
+.af-form-card .af-form-desc { font-size: .85rem; opacity: .7; margin-top: 2px; }
+.af-form-card .af-form-badges { margin-top: 6px; }
+
+/* ---- Builder ---- */
+.af-builder { max-width: 980px; margin: 16px auto; }
+.af-palette {
+    display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px;
+}
+.af-field-card {
+    display: flex; align-items: center; gap: 12px;
+    border: 1px solid var(--tblr-border-color, rgba(127,127,127,.25));
+    border-left: 4px solid #4f46e5;
+    border-radius: 10px; padding: 10px 14px; margin-bottom: 8px;
+    background: rgba(127,127,127,.03);
+}
+.af-field-card.af-kind-target { border-left-color: #0ea5e9; }
+.af-field-card.af-kind-attribute { border-left-color: #16a34a; }
+.af-field-card .af-fc-main { flex: 1; min-width: 0; }
+.af-field-card .af-fc-label { font-weight: 700; }
+.af-field-card .af-fc-meta { font-size: .82rem; opacity: .7; }
+.af-field-card .af-fc-actions { display: flex; gap: 4px; flex: 0 0 auto; }
+
+.af-badge {
+    display: inline-block; font-size: .72rem; font-weight: 600;
+    padding: 2px 8px; border-radius: 20px;
+    background: rgba(99,102,241,.15); color: inherit;
+}
+.af-badge.af-badge-target { background: rgba(14,165,233,.18); }
+.af-badge.af-badge-attr { background: rgba(22,163,74,.18); }
+.af-badge.af-badge-req { background: rgba(220,38,38,.15); }
+
+/* ---- Builder tables (GLPI-rule-like) ---- */
+.af-table { width: 100%; }
+.af-table th { font-size: .8rem; text-transform: uppercase; opacity: .65; font-weight: 600; }
+.af-table td { vertical-align: middle; }
+.af-table .af-value { min-width: 200px; }
+.af-table .af-value em { opacity: .6; }
+.af-adv-row > td { background: rgba(127,127,127,.05); border-top: 0; }
+.af-adv-grid {
+    display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center;
+    padding: 6px 2px; font-size: .9rem;
+}
+.af-adv-grid label { margin: 0; display: inline-flex; align-items: center; gap: 6px; }
